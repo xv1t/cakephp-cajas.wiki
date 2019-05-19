@@ -80,3 +80,11 @@ Cajax create JS files:
 Test js for file with extenssions, for example `index.ctp.test.js` for testing and developing
 
 Add a script URL to your layout
+
+## Embedding to page
+Add to layout code after the `</body>`
+```php
+<script>
+<?= $this->fetch('cajas_after_script'); ?>
+</script>
+```
