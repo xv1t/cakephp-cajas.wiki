@@ -39,6 +39,8 @@ Create one big JS file and all function put to them.
 
 ## Cajax method
 
+Separate JS code to other file with `.ctp.js` extension. And you do not forget where place of JS code for CTP element.
+
 `Template/Users/index.ctp`
 ```php
 <div class="app">
@@ -59,3 +61,11 @@ new Vue({
   }
 });
 ```
+
+## What Cajax doing?
+
+Prepared by you
+1. Load plugin "Cajax"
+2. Add a Helper to View class
+3. After the edit your project run `bin/cake cajax jsbuild`. Cajax create: webroot/js/cajax-template.js, and webroot/js/cajax-template.min.js, webroot/js/cajax-template.test.js and webroot/js/cajax-template.test.min.js
+
