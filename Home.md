@@ -64,11 +64,11 @@ new Vue({
 
 ## What Cajax doing?
 
-Prepared by you
-1. Load plugin "Cajax"
-2. Add a Helper to View class
-3. After the edit your project run `bin/cake cajax build` or run daemon watcher for changing JS files on the fly `vendor/xv1t/cakephp-cajas/bin/cajas_daemon`
-4. All your JS files was syntax javascript cheking by `nodejs`, please monitoring console messages
+For the build procedure cajax do
+1. Find all `*.js` files
+2. Check javascript syntax with `node.js`
+3. Build result file in the `webroot/js` dir
+4. After the render add a code to the `footer` of layout for execute code.
 
 Cajax create or update JS files: 
 
