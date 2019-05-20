@@ -7,7 +7,7 @@ For the checking syntax need a `nodejs`
 
 # Load plugin
 ```bash
-bin/cake plugin load "cajas"
+bin/cake plugin load "Cajas"
 ```
 
 # Activate Helper
@@ -36,7 +36,7 @@ Template/
 # Build main js files
 Manualy execute^
 ```bash
-bin/cake cajas build
+bin/cake cajas "build"
 ```
 
 After build in the `webroot` directory you can see the files:
