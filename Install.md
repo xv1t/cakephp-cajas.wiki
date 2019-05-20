@@ -10,9 +10,10 @@ For the checking syntax need a `nodejs`
 bin/cake plugin load "Cajas"
 ```
 
-Check avialable command for plugin and find `cajas` line. Thats ok!
+Check avialable command for plugin run `bin/cake` and find `cajas` line. Thats ok!
+
+Example return of `bin/cake`
 ```bash
-bin/cake
 No command provided. Choose one of the available commands.
 
 Current Paths:
