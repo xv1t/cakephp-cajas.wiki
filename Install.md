@@ -67,6 +67,20 @@ Template/
     edit.ctp
     edit.ctp.js
 ```
+# Update your layout
+Update file `Template/Layout/default.ctp`
+
+Insert code in the `<head>` section
+```php
+    <?= $this->Html->script('cajas') ?>
+    <?= $this->Html->script('cajas.test') ?>
+```
+
+Add to layout code after the `</body>`
+```php
+<script><?= $this->fetch('cajas_after_script'); ?></script>
+```
+
 # Build main js files
 Manualy execute^
 ```bash
