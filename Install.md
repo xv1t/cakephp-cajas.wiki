@@ -64,3 +64,5 @@ Daemon automatically update files
     cajas.js
     cajas.test.js
 ```
+
+For stop daemon press `Ctrl+C` in the console
