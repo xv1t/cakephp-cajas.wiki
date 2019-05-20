@@ -67,15 +67,13 @@ new Vue({
 Prepared by you
 1. Load plugin "Cajax"
 2. Add a Helper to View class
-3. After the edit your project run `bin/cake cajax jsbuild`. 
-4. All your JS files was syntax javascript cheking by `nodejs`
+3. After the edit your project run `bin/cake cajax build` or run daemon watcher for changing JS files on the fly `vendor/xv1t/cakephp-cajas/bin/cajas_daemon`
+4. All your JS files was syntax javascript cheking by `nodejs`, please monitoring console messages
 
 Cajax create JS files: 
 
-1. webroot/js/cajax-template.js, 
-2. webroot/js/cajax-template.min.js
-3. webroot/js/cajax-template.test.js 
-4. webroot/js/cajax-template.test.min.js
+1. webroot/js/cajax.js, 
+3. webroot/js/cajax.test.js
 
 Test js for file with extenssions, for example `index.ctp.test.js` for testing and developing
 
