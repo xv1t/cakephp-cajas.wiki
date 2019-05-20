@@ -58,3 +58,9 @@ Run daemon in the new console from project dir
 vendor/xv1t/cakephp-cajas/bin/cajas_daemon
 ```
 This daemon automatically run `cajax build` procedure after the all changes in the `*.js` files.
+
+Daemon automatically update files
+```
+    cajas.js
+    cajas.test.js
+```
