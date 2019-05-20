@@ -10,6 +10,39 @@ For the checking syntax need a `nodejs`
 bin/cake plugin load "Cajas"
 ```
 
+Check avialable command for plugin and find `cajas` line. Thats ok!
+```bash
+bin/cake
+No command provided. Choose one of the available commands.
+
+Current Paths:
+
+* app:  src/
+* root: /.../my_app_name/
+* core: /.../my_app_name/vendor/cakephp/cakephp/
+
+Available Commands:
+
+- bake
+- benchmark
+- cache
+- cajas
+- compile
+- completion
+- console
+- whitespace
+- help
+- i18n
+- migrations
+- orm_cache
+- plugin
+- pole
+- routes
+- schema_cache
+- server
+- version
+```
+
 # Activate Helper
 In the `View/AppView.php` in the function `initialize`
 ```php
