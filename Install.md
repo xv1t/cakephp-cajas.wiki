@@ -82,6 +82,57 @@ webroot\
     cajas.test.js
 ```
 
+Example success return out from build
+```
+Check files
+---------------------------------------------------------------
+Syntax OK: [Template/Element/element1.ctp.js]
+Syntax OK: [Template/Element/Flash/default.ctp.js]
+Syntax OK: [Template/Users/edit.ctp.js]
+Syntax OK: [Template/Users/index.ctp.js]
+Syntax OK: [Template/Users/edit.ctp.test.js]
+
+Build
+---------------------------------------------------------------
+Syntax OK: [/srv/data0/projects/it/docker/test03/php/my_app_name/tmp/cache/cajas/build/cajas.js]
+Syntax OK: [/srv/data0/projects/it/docker/test03/php/my_app_name/tmp/cache/cajas/build/cajas.test.js]
+Write prod files
+2019-05-20T09:36:21+00:00: Build OK
+```
+
+Example return with Syntax error in the file `edit.ctp.js`
+```
+Check files
+---------------------------------------------------------------
+Syntax OK: [Template/Element/element1.ctp.js]
+Syntax OK: [Template/Element/Flash/default.ctp.js]
+Syntax OK: [Template/Users/edit.ctp.js]
+Syntax OK: [Template/Users/index.ctp.js]
+Syntax OK: [Template/Users/edit.ctp.test.js]
+
+Build
+---------------------------------------------------------------
+Syntax OK: [/srv/data0/projects/it/docker/test03/php/my_app_name/tmp/cache/cajas/build/cajas.js]
+Syntax OK: [/srv/data0/projects/it/docker/test03/php/my_app_name/tmp/cache/cajas/build/cajas.test.js]
+Write prod files
+2019-05-20T09:36:21+00:00: Build OK
+vt@rec:/srv/data0/projects/it/docker/test03/php/my_app_name$ cake cajas build
+Check files
+---------------------------------------------------------------
+Syntax OK: [Template/Element/element1.ctp.js]
+Syntax OK: [Template/Element/Flash/default.ctp.js]
+/srv/data0/projects/it/docker/test03/php/my_app_name/src/Template/Users/edit.ctp.js:5
+    [1,23,4565,76,20;
+                    ^
+
+SyntaxError: Unexpected token ;
+    at checkScriptSyntax (bootstrap_node.js:488:5)
+    at startup (bootstrap_node.js:179:11)
+    at bootstrap_node.js:609:3
+Syntax ERROR [Template/Users/edit.ctp.js]
+Aborted
+```
+
 # Daemon watch for changing js files
 For the rapid development run a daemon.
 
