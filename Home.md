@@ -70,7 +70,7 @@ Prepared by you
 3. After the edit your project run `bin/cake cajax build` or run daemon watcher for changing JS files on the fly `vendor/xv1t/cakephp-cajas/bin/cajas_daemon`
 4. All your JS files was syntax javascript cheking by `nodejs`, please monitoring console messages
 
-Cajax create JS files: 
+Cajax create or update JS files: 
 
 1. webroot/js/cajax.js, 
 3. webroot/js/cajax.test.js
