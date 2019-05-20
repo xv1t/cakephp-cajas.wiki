@@ -79,7 +79,14 @@ Test js for file with extenssions, for example `index.ctp.test.js` for testing a
 
 Add a script URL to your layout
 
-## Embedding to page
+## Embedding to layout
+
+Before `</head>` add a code:
+```php
+    <?= $this->Html->script('cajas') ?>
+    <?= $this->Html->script('cajas.test') ?>
+```
+
 Add to layout code after the `</body>`
 ```php
 <script>
